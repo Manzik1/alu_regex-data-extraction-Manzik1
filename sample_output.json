@@ -1,0 +1,19 @@
+{
+    "emails": [
+        "s***@example.com"
+    ],
+    "urls": [
+        "https://www.example.com/***",
+        "http://subdomain.example.org/***"
+    ],
+    "phones": [
+        "123***7890",
+        "123***7890",
+        "123***7890",
+        "000***0000"
+    ],
+    "credit_cards": [
+        "**** **** **** 1111",
+        "**** **** **** 0004"
+    ]
+}

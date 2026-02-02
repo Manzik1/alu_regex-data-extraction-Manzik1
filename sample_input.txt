@@ -1,0 +1,22 @@
+System Log Report – External API Response
+
+For support inquiries, contact us at support@example.com or sales-team@company.co.uk.
+Please note that emails like bad..email@site.c or admin@@fake.com are invalid and should be ignored.
+
+Visit our official website at https://www.example.com/products/item?id=12345
+You may also check http://subdomain.example.org/page/info for documentation.
+Unsafe URLs such as javascript:alert('XSS') or ftp://files.example.com should not be processed.
+
+Customer service phone numbers include:
+(123) 456-7890
+123-456-7890
+123.456.7890
+Invalid numbers like 12-345 or 123456 should be ignored.
+
+Payment records detected the following card numbers:
+4111 1111 1111 1111
+5500-0000-0000-0004
+3400 000000 00009
+Invalid card numbers such as 1234-5678-90 or 9999 8888 should not be accepted.
+
+End of report.
