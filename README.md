@@ -26,9 +26,10 @@ Validated to reject malformed or suspicious input
 Masked where necessary to protect sensitive information
 
 Project Structure
+
 alu_regex-data-extraction-manzikevin/
 │
-├──src/
+├── src/
 │   └── main.py
 │
 ├── sample_input.txt
@@ -73,6 +74,7 @@ Example output:
 
 https://example.com/***
 
+
 Phone Numbers
 
 Supports common real-world formats such as:
@@ -90,6 +92,7 @@ Middle digits are hidden for privacy
 Example output:
 
 123***7890
+
 
 Credit Card Numbers
 
@@ -128,11 +131,13 @@ Extracted and sanitized data is written to sample_output.json in a structured an
     "credit_cards": []
 }
 
+
 How to Run
 
 From the project root directory:
 
 python3 main.py
+
 
 
 After execution:
